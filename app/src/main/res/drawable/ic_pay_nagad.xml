@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Crisp Nagad-inspired warm orange-red rounded badge with flame-spark emblem -->
+    <path
+        android:fillColor="#FFED5A1D"
+        android:pathData="M9,0L27,0C31.97,0 36,4.03 36,9L36,27C36,31.97 31.97,36 27,36L9,36C4.03,36 0,31.97 0,27L0,9C0,4.03 4.03,0 9,0Z" />
+    <path
+        android:fillColor="#FFD82B1E"
+        android:pathData="M0,20C10,16 24,25 36,15L36,27C36,31.97 31.97,36 27,36L9,36C4.03,36 0,31.97 0,27Z" />
+    <!-- Outer luminous arc -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M18,7.2C12.04,7.2 7.2,12.04 7.2,18C7.2,23.96 12.04,28.8 18,28.8C23.96,28.8 28.8,23.96 28.8,18C28.8,14.5 27.1,11.4 24.5,9.4L22.8,11.8C24.7,13.2 25.9,15.5 25.9,18C25.9,22.36 22.36,25.9 18,25.9C13.64,25.9 10.1,22.36 10.1,18C10.1,13.64 13.64,10.1 18,10.1C19.6,10.1 21.1,10.6 22.3,11.4L24.0,9.0C22.3,7.9 20.2,7.2 18,7.2Z" />
+    <!-- Inner golden spark flame -->
+    <path
+        android:fillColor="#FFFDE047"
+        android:pathData="M19.8,11.6C20.2,14.1 18.1,15.5 18.4,17.8C18.6,19.1 19.6,19.9 20.5,19.4C21.2,18.9 21.3,17.9 21.0,17.1C22.8,18.3 23.4,20.8 21.8,22.8C20.1,24.8 16.8,24.9 15.0,22.8C13.2,20.6 13.7,17.3 16.1,15.3C17.4,14.2 19.0,13.1 19.8,11.6Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M17.8,18.1C18.7,19.5 19.2,21.0 18.0,22.3C16.8,23.5 15.2,22.6 15.5,20.8C15.7,19.6 16.9,18.8 17.8,18.1Z" />
+</vector>

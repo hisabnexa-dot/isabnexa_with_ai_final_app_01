@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Crisp bKash-inspired rounded magenta badge with geometric folded bird emblem -->
+    <path
+        android:fillColor="#FFE2136E"
+        android:pathData="M9,0L27,0C31.97,0 36,4.03 36,9L36,27C36,31.97 31.97,36 27,36L9,36C4.03,36 0,31.97 0,27L0,9C0,4.03 4.03,0 9,0Z" />
+    <!-- Subtle inner highlight -->
+    <path
+        android:fillColor="#22FFFFFF"
+        android:pathData="M9,0L27,0C31.97,0 36,4.03 36,9L36,14C24,18 12,12 0,15L0,9C0,4.03 4.03,0 9,0Z" />
+    <!-- Geometric origami bird wing (white) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M18.2,17.2L10.3,8.3L22.1,10.6L18.2,17.2Z" />
+    <path
+        android:fillColor="#FFFDE4EF"
+        android:pathData="M18.2,17.2L22.1,10.6L26.2,15.6L18.2,17.2Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M18.2,17.2L26.2,15.6L19.4,24.8L18.2,17.2Z" />
+    <path
+        android:fillColor="#FFF9C6DC"
+        android:pathData="M18.2,17.2L19.4,24.8L12.7,26.8L18.2,17.2Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M18.2,17.2L12.7,26.8L10.8,20.2L18.2,17.2Z" />
+    <!-- Tiny beak notch -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M26.2,15.6L29.1,14.8L25.4,17.8Z" />
+    <!-- Lower subtle dot accent -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10.4,16.7L12.2,17.8L10.8,19.4Z" />
+</vector>

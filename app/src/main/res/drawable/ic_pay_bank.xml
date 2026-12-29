@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Crisp Bank rounded deep royal blue badge -->
+    <path
+        android:fillColor="#FF1D4ED8"
+        android:pathData="M9,0L27,0C31.97,0 36,4.03 36,9L36,27C36,31.97 31.97,36 27,36L9,36C4.03,36 0,31.97 0,27L0,9C0,4.03 4.03,0 9,0Z" />
+    <path
+        android:fillColor="#FF1E3A8A"
+        android:pathData="M0,23L36,16L36,27C36,31.97 31.97,36 27,36L9,36C4.03,36 0,31.97 0,27Z" />
+    <!-- Pediment roof -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M18,7.8L7.8,13.6L28.2,13.6Z" />
+    <!-- Upper frieze bar -->
+    <path
+        android:fillColor="#FFDBEAFE"
+        android:pathData="M9.0,14.5L27.0,14.5L27.0,16.1L9.0,16.1Z" />
+    <!-- Three crisp classical pillars -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11.0,17.0L13.6,17.0L13.6,23.6L11.0,23.6Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M16.7,17.0L19.3,17.0L19.3,23.6L16.7,23.6Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M22.4,17.0L25.0,17.0L25.0,23.6L22.4,23.6Z" />
+    <!-- Steps / base plinth -->
+    <path
+        android:fillColor="#FFDBEAFE"
+        android:pathData="M8.6,24.4L27.4,24.4L27.4,26.0L8.6,26.0Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M7.4,26.7L28.6,26.7L28.6,28.2L7.4,28.2Z" />
+</vector>

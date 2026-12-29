@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Crisp Cash rounded emerald green badge with stylized note & Taka mark -->
+    <path
+        android:fillColor="#FF15803D"
+        android:pathData="M9,0L27,0C31.97,0 36,4.03 36,9L36,27C36,31.97 31.97,36 27,36L9,36C4.03,36 0,31.97 0,27L0,9C0,4.03 4.03,0 9,0Z" />
+    <path
+        android:fillColor="#FF166534"
+        android:pathData="M0,22L36,16L36,27C36,31.97 31.97,36 27,36L9,36C4.03,36 0,31.97 0,27Z" />
+    <!-- Back banknote layer -->
+    <path
+        android:fillColor="#FFBBF7D0"
+        android:pathData="M9.0,10.2L27.4,10.2C28.4,10.2 29.2,11.0 29.2,12.0L29.2,20.5L7.2,20.5L7.2,12.0C7.2,11.0 8.0,10.2 9.0,10.2Z" />
+    <!-- Front crisp banknote -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M8.6,13.0L27.4,13.0C28.5,13.0 29.4,13.9 29.4,15.0L29.4,24.4C29.4,25.5 28.5,26.4 27.4,26.4L8.6,26.4C7.5,26.4 6.6,25.5 6.6,24.4L6.6,15.0C6.6,13.9 7.5,13.0 8.6,13.0Z" />
+    <!-- Green center medallion -->
+    <path
+        android:fillColor="#FF16A34A"
+        android:pathData="M18.0,15.5A4.2,4.2 0 1,0 18.0,23.9A4.2,4.2 0 1,0 18.0,15.5Z" />
+    <!-- Subtle side dots -->
+    <path
+        android:fillColor="#FF15803D"
+        android:pathData="M10.2,18.4A1.3,1.3 0 1,0 10.2,21.0A1.3,1.3 0 1,0 10.2,18.4Z" />
+    <path
+        android:fillColor="#FF15803D"
+        android:pathData="M25.8,18.4A1.3,1.3 0 1,0 25.8,21.0A1.3,1.3 0 1,0 25.8,18.4Z" />
+    <!-- White crisp mini glyph inside medallion (clean stylized currency dot/stroke) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M16.1,17.3L19.6,17.3L19.6,18.5L18.4,18.5L18.4,20.8C18.4,21.2 18.7,21.4 19.1,21.4C19.4,21.4 19.7,21.2 19.9,20.9L20.7,21.7C20.3,22.3 19.6,22.7 18.8,22.7C17.6,22.7 17.0,22.0 17.0,20.8L17.0,18.5L16.1,18.5Z" />
+</vector>
